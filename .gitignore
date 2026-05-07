@@ -1,0 +1,12 @@
+# Claude Code per-user settings — never commit
+.claude/settings.local.json
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
